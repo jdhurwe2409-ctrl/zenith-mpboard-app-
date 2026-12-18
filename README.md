@@ -10,7 +10,7 @@
 [![Price](https://img.shields.io/badge/100%25%20Free-No%20Ads-FF9800?style=for-the-badge)](https://github.com/jdhurwe2409-ctrl/zenith-mpboard-app-/releases/latest)
 [![Website](https://img.shields.io/badge/Visit-Portfolio%20Website-00BFA5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zenith.jdhurwe2409.workers.dev/)
 
-### [Download Latest ZENITH.apk (v1.7.7)](https://github.com/jdhurwe2409-ctrl/zenith-mpboard-app-/releases/download/v1.7.7/ZENITH.apk) · [Visit Official Website](https://zenith.jdhurwe2409.workers.dev/)
+### [Download Latest ZENITH.apk](https://github.com/jdhurwe2409-ctrl/zenith-mpboard-app-/releases/latest/download/ZENITH.apk) · [Visit Official Website](https://zenith.jdhurwe2409.workers.dev/)
 
 </div>
 
